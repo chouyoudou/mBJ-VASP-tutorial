@@ -1,3 +1,5 @@
+
+
 ## mBJ-tutorial
 Tutorial of mBJ calculation in VASP
 
@@ -43,8 +45,7 @@ https://vaspkit.com/
     * Delete the k points with weight in EIGENVAL
     * Ploting 
     ```shell
+    # vaspkit -task 211 generates KLABELS and BAND.dat for band.py
     vaspkit -task 211
     python band.py
     ```
-  
-  
